@@ -1,0 +1,7 @@
+{
+  "temperature": { "value": 31, "unit": "°C", "feelsLike": 33, "icon": "sun" },
+  "humidity": { "value": 55, "unit": "%", "icon": "droplet" },
+  "wind": { "value": 12, "unit": "km/h", "icon": "wind" },
+  "visibility": { "value": 10, "unit": "km", "icon": "eye" },
+  "uv": { "value": 5, "icon": "sun" }
+}

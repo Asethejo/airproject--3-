@@ -1,0 +1,11 @@
+{
+  "recommendation": "Air quality is Poor today. People with asthma should avoid prolonged outdoor activities.",
+  "category": "Poor",
+  "sensitiveGroups": ["Children","Asthma Patients","Senior Citizens","Heart Disease Patients"],
+  "activities": {
+    "Morning Walk": "Safe",
+    "Cycling": "Moderate",
+    "Jogging": "Unsafe",
+    "Outdoor Sports": "Unsafe"
+  }
+}

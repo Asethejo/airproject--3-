@@ -1,0 +1,18 @@
+{
+  "hourly": [
+    { "time": "12:00 PM", "aqi": 75 },
+    { "time": "01:00 PM", "aqi": 78 },
+    { "time": "02:00 PM", "aqi": 82 },
+    { "time": "03:00 PM", "aqi": 85 },
+    { "time": "04:00 PM", "aqi": 88 }
+  ],
+  "weekly": [
+    { "day": "Mon", "aqi": 65 },
+    { "day": "Tue", "aqi": 72 },
+    { "day": "Wed", "aqi": 80 },
+    { "day": "Thu", "aqi": 75 },
+    { "day": "Fri", "aqi": 68 },
+    { "day": "Sat", "aqi": 60 },
+    { "day": "Sun", "aqi": 55 }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "routes": [
+    {
+      "id": "route1",
+      "name": "Fastest Route",
+      "distance": "5.2 km",
+      "duration": "15 min",
+      "aqi": 85,
+      "safetyLevel": "Moderate"
+    },
+    {
+      "id": "route2",
+      "name": "Cleanest Route",
+      "distance": "6.1 km",
+      "duration": "18 min",
+      "aqi": 45,
+      "safetyLevel": "Safe"
+    }
+  ],
+  "safeRoute": {
+    "id": "route2",
+    "name": "Cleanest Route",
+    "distance": "6.1 km",
+    "duration": "18 min",
+    "aqi": 45,
+    "safetyLevel": "Safe"
+  }
+}

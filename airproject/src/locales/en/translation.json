@@ -1,0 +1,171 @@
+{
+  "navigation": {
+    "dashboard": "Air Quality",
+    "forecast": "Forecast",
+    "planner": "Route Planner",
+    "history": "My Exposure",
+    "alerts": "Profile & Alerts",
+    "about": "About",
+    "tech": "Technology",
+    "getStarted": "Get Started",
+    "airMonitors": "Air Monitors",
+    "discover": "Discover"
+  },
+  "header": {
+    "live": "LIVE IND:",
+    "logout": "Log Out"
+  },
+  "search": {
+    "placeholder": "Search Indian cities (e.g. Delhi, Mumbai, Bengaluru)...",
+    "noResults": "No Indian cities found matching",
+    "recent": "Recent Searches",
+    "history": "History",
+    "cities": "Cities:",
+    "active": "Active"
+  },
+  "dashboard": {
+    "mainTitle": "Air Quality",
+    "index": "Index",
+    "localTime": "Local time",
+    "local": "Local"
+  },
+  "mainStats": {
+    "cardTag": "Main Statistics",
+    "emptyState": "Select a city on the map or search to view details.",
+    "aqi": "AQI",
+    "dominant": "Dominant",
+    "temp": "Temp",
+    "humidity": "Humidity",
+    "windSpeed": "Wind Speed",
+    "flow": "Flow",
+    "trendTitle": "7-Day AQI Trend",
+    "min": "Min",
+    "max": "Max"
+  },
+  "aqi": {
+    "good": "Good",
+    "moderate": "Moderate",
+    "sensitive": "Sensitive",
+    "unhealthy": "Unhealthy",
+    "veryUnhealthy": "Very Unhealthy",
+    "hazardous": "Hazardous"
+  },
+  "aqiDesc": {
+    "good": "Air quality is satisfactory.",
+    "moderate": "Acceptable air quality.",
+    "sensitive": "Unhealthy for sensitive groups.",
+    "unhealthy": "Health effects may be experienced.",
+    "veryUnhealthy": "Health alert: significant health risk.",
+    "hazardous": "Emergency health warning."
+  },
+  "risk": {
+    "title": "Health Risk Gauge",
+    "level": "Risk Level",
+    "guidance": "Health Guidance",
+    "pm25desc": "High PM2.5 detected. Fine particles can enter the bloodstream.",
+    "o3desc": "High Ozone detected. Can trigger asthma and respiratory issues.",
+    "defaultdesc": "Conditions are stable. Proceed with normal activities."
+  },
+  "footer": {
+    "share": "Share:",
+    "copyright": "© 2026 AirIndx IND"
+  },
+  "alert": {
+    "highAqiTitle": "High AQI in",
+    "highAqiBody": "AQI is {{aqi}}, above your alert threshold of {{threshold}}.",
+    "dismiss": "Dismiss alert"
+  },
+  "forecast": {
+    "title": "Air Quality Forecast",
+    "subtitle": "24-Hour Predictive Model",
+    "hour": "hour",
+    "hours": "hours",
+    "now": "Now",
+    "am": "AM",
+    "pm": "PM",
+    "loading": "Generating predictive forecast..."
+  },
+  "planner": {
+    "title": "Route Planner",
+    "from": "From City",
+    "to": "To City",
+    "departure": "Departure Time",
+    "planRoute": "Plan a Route",
+    "fastest": "Fastest Route",
+    "lowPollution": "Low-Pollution Alternative",
+    "distance": "Distance:",
+    "duration": "Duration:",
+    "avgAqi": "Avg Route AQI:",
+    "peakAqi": "Peak AQI:",
+    "hr": "hr",
+    "km": "km",
+    "loading": "Calculating exposure...",
+    "errorBoth": "Choose both a source and a destination city.",
+    "errorDifferent": "Source and destination must be different cities.",
+    "tooltip": "Enter your trip to see the predicted AQI exposure along the way, plus a lower-pollution alternative if one exists.",
+    "getForecast": "Get Route AQI Forecast",
+    "avg": "Avg",
+    "peakExposure": "Peak exposure:",
+    "waypoint": "Waypoint {{index}}",
+    "recommendation": "This route trades a bit more distance for meaningfully lower pollution exposure — recommended for sensitive groups."
+  },
+  "history": {
+    "title": "Personal Exposure History",
+    "clear": "Clear History",
+    "empty": "No exposure data logged yet.",
+    "time": "Time:",
+    "city": "City:",
+    "level": "Level:"
+  },
+  "profile": {
+    "healthTitle": "Health Profile",
+    "conditions": "Pre-existing Conditions",
+    "asthma": "Asthma",
+    "allergies": "Allergies / Respiratory",
+    "heart": "Heart Condition",
+    "pregnant": "Pregnant",
+    "ageGroup": "Age Group",
+    "child": "Child (0-12)",
+    "teen": "Teen (13-19)",
+    "adult": "Adult (20-60)",
+    "senior": "Senior (60+)",
+    "threshold": "Personal AQI Alert Threshold",
+    "saveProfile": "Save Health Profile",
+    "notifTitle": "Notification Preferences",
+    "push": "Enable Push Notifications",
+    "email": "Enable Email Alerts",
+    "breachOnly": "Only alert when AQI breaches my threshold",
+    "saveNotif": "Save Preferences"
+  },
+  "login": {
+    "title": "Welcome to AirIndx",
+    "subtitle": "Monitor real-time air quality across India.",
+    "loginTab": "Login",
+    "signupTab": "Sign Up",
+    "email": "Email Address",
+    "password": "Password",
+    "name": "Full Name",
+    "submitLogin": "Sign In",
+    "submitSignup": "Create Account",
+    "errorAuth": "Authentication failed",
+    "errorValidation": "Please fill in all fields correctly.",
+    "loading": "Please wait..."
+  },
+  "consent": {
+    "title": "Local Air Quality",
+    "message": "Allow location access to instantly see the air quality in your nearest city.",
+    "allow": "Allow Location",
+    "maybeLater": "Maybe Later",
+    "finding": "Locating nearest city..."
+  },
+  "dynamic": {
+    "aqiInCity": "AQI in {{city}}",
+    "weatherForCity": "Weather Forecast for {{city}}",
+    "historyForCity": "7-Day History for {{city}}",
+    "dominantInCity": "Dominant Pollutant in {{city}}"
+  },
+  "source": "Source",
+  "destination": "Destination",
+  "departAt": "Depart at",
+  "selectCity": "Select City..."
+}

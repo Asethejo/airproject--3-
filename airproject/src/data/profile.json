@@ -1,0 +1,18 @@
+{
+  "profile": {
+    "preferences": {
+      "theme": "dark",
+      "notifications": true,
+      "distanceUnit": "km",
+      "temperatureUnit": "celsius"
+    },
+    "health": {
+      "sensitiveGroups": ["Asthma"],
+      "alertsEnabled": true
+    },
+    "savedLocations": [
+      { "id": "loc1", "name": "Home", "lat": 12.9716, "lng": 77.5946 },
+      { "id": "loc2", "name": "Work", "lat": 12.9352, "lng": 77.6245 }
+    ]
+  }
+}
